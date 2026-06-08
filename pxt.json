@@ -1,5 +1,5 @@
 {
-    "name": "seilbahn Receiver V1",
+    "name": "seilbahn Receiver V1 Switch",
     "description": "",
     "dependencies": {
         "core": "*",
